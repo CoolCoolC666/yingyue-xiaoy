@@ -13,6 +13,6 @@
 
 ## 适用素材
 
-以上说明适用于本仓库内的映月、小Y角色图和文档，包括 `assets/characters/` 下的三张像素图。
+以上说明适用于本仓库内的映月、小Y角色图和文档，包括 `assets/characters/` 下的三张像素图与 `assets/stickers/` 下已收录的贴纸成品。
 
 仓库中引用的参考项目 [BenBenHS/maimai-tangtang](https://github.com/BenBenHS/maimai-tangtang) 及其中的麦麦、糖糖角色与素材不属于本仓库，未在本仓库再发布，其使用权归原作者所有。

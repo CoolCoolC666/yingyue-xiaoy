@@ -20,7 +20,9 @@
 
 <img src="assets/characters/yingyue-pixel-emotions-v2.jpg" width="100%" alt="白发映月像素六档表情：平静、惊讶、生气、害羞、无语、微笑">
 
-这套六档已经做成聊天表情包（例如「好诡异的天气」）。单张贴纸的成品图还在收集中，目前仓库先收录表情底表：
+这套六档已经做成聊天表情包。目前已收第一张成品「好诡异的天气」，其余贴纸还在陆续归档：
+
+<img src="assets/stickers/yingyue-pixel/yingyue-sticker-weather-01.png" width="260" alt="白发映月像素贴纸：好诡异的天气">
 
 | 档位 | 位置 | 表情包用法参考 |
 | --- | --- | --- |

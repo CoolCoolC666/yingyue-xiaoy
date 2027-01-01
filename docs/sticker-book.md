@@ -22,9 +22,15 @@
 
 ## 聊天气泡表情包
 
-作者已经用这套白发映月像素表情做成聊天表情包，已知的成品如「好诡异的天气」（黑底白字气泡）。
+作者已经用这套白发映月像素表情做成聊天表情包。目前仓库已收 1 张成品：
 
-单张贴纸成品文件还在收集中，收齐后放在 [`assets/stickers/yingyue-pixel/`](../assets/stickers/yingyue-pixel/README.md)。当前仓库只收录表情底表，不拿底表冒充成品贴纸。
+<img src="../assets/stickers/yingyue-pixel/yingyue-sticker-weather-01.png" width="50%" alt="白发映月像素贴纸：好诡异的天气（深蓝紫底，底部白字）">
+
+| 配字 | 文件 | 尺寸 | 说明 |
+| --- | --- | --- | --- |
+| 好诡异的天气 | [`yingyue-sticker-weather-01.png`](../assets/stickers/yingyue-pixel/yingyue-sticker-weather-01.png) | 810 × 810 PNG | 取「惊讶」档的张口表情，深蓝紫底，底部白字 |
+
+其余单张贴纸成品还在收集中，收齐后放在 [`assets/stickers/yingyue-pixel/`](../assets/stickers/yingyue-pixel/README.md)。当前仓库同时收录表情底表与已收到的贴纸成品，不拿底表冒充成品贴纸。
 
 ## 黑发小Y · 像素六档 v2（待向映月靠拢）
 
@@ -49,7 +55,7 @@
 
 ## 还没入库的
 
-- 白发映月聊天表情包的单张贴纸成品（如「好诡异的天气」）
+- 白发映月聊天表情包里的其余单张贴纸成品（已收「好诡异的天气」1 张）
 - 小Y 按映月画法重制后的像素六档
 - 映月、小Y 在其它位面的现役立绘（待按 261201 硬约束复核）
 - 旧设小Y（米色开衫）与老版稿件：只进 `assets/archive/`，不进本页
