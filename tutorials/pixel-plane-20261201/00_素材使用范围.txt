@@ -1,0 +1,15 @@
+素材使用范围 · 像素位面跟练包 2026-12-01
+
+本目录与所链接的角色图、贴纸成品由映月Moonlight创作和维护。
+仓库正式开放许可尚未确定；转载、改编、做成表情包二次发布或商用前，请先联系作者确认。
+分享时请注明出处「映月Moonlight」并附上本仓库链接。
+
+适用范围：
+- assets/characters/yingyue-pixel-emotions-v2.jpg
+- assets/characters/xiaoy-pixel-emotions-v2.jpg
+- assets/characters/yingyue-xiaoy-pixel-dialogue-v4.jpg
+- assets/stickers/yingyue-pixel/yingyue-sticker-weather-01.png
+
+仓库中引用的参考项目 BenBenHS/maimai-tangtang 及其中的麦麦、糖糖角色与素材不属于本仓库，未在本仓库再发布，其使用权归原作者所有。
+
+完整说明见仓库根目录 USAGE.md。

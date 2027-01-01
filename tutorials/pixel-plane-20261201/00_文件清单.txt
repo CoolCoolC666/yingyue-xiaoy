@@ -1,0 +1,8 @@
+像素位面跟练包 2026-12-01 · 文件校验清单
+说明：本包不复制媒体文件，以下路径相对仓库根目录；按原文件保存。
+
+SHA-256  SIZE(bytes)  PATH
+a6b3cec69445a82ab6af67f83476c97d41e8bda74ab32b383ce41b67285f3782  1245045  assets/characters/xiaoy-pixel-emotions-v2.jpg
+557a27e5a56ec5f459fa46ef203ed8e03dd78f2ff423550502e2dde85bfec7c7  610433  assets/characters/yingyue-pixel-emotions-v2.jpg
+93a3a3791fb2efa5a39acd693586de6dbf8e0f40c39512972dab756675c829d6  2941079  assets/characters/yingyue-xiaoy-pixel-dialogue-v4.jpg
+de81fee7f5859ca804fe07bfbc455ff9cfe26d2405f55f320314b8fd48a464ce  540715  assets/stickers/yingyue-pixel/yingyue-sticker-weather-01.png

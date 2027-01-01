@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 111" width="960" height="111" role="img">
+<title>一起玩</title>
+<defs><linearGradient id="wash"><stop stop-color="#1c2238"/><stop offset="1" stop-color="#28324f"/></linearGradient></defs>
+<g font-family="system-ui, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif">
+<rect width="960" height="111" rx="16" fill="url(#wash)"/>
+<path d="M690 0h270v111H630z" fill="#9da7ff" opacity=".16"/>
+<path d="M752 0h208v111H692z" fill="#f0c677" opacity=".13"/>
+<rect x="23" y="19" width="73" height="73" rx="17" fill="#303a58"/>
+<g transform="translate(29 29)" fill="none" stroke="#d4dbf5" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M31 7l4.6 17.4L53 29l-17.4 4.6L31 51l-4.6-17.4L9 29l17.4-4.6z"/><circle cx="53" cy="13" r="3"/><circle cx="12" cy="47" r="2.4"/></g>
+<text x="117" y="51" font-size="32" font-weight="720" fill="#f4f1ff">一起玩</text>
+<text x="119" y="79" font-size="16" fill="#c9d1ea">二创、建议与共创邀请</text>
+<text x="742" y="64" font-size="17" letter-spacing="2.4" text-anchor="middle" fill="#c9d1ea">CREATE</text>
+<g transform="translate(858 54)" fill="#9da7ff"><path d="M0-12l3.4 8.6L12 0l-8.6 3.4L0 12l-3.4-8.6L-12 0l8.6-3.4z"/></g>
+<g transform="translate(906 55)" fill="#f0c677"><circle r="10" opacity=".28"/><path d="M4-10a10 10 0 1 0 5 16A8 8 0 0 1 4-10z"/></g>
+</g>
+</svg>

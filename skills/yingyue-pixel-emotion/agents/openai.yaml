@@ -1,0 +1,4 @@
+interface:
+  display_name: "映月像素六档表情"
+  short_description: "按白发映月像素六档 v2 的画法设计三列两行六档表情底表，核对角色硬约束"
+  default_prompt: "使用 $yingyue-pixel-emotion，按白发映月像素六档 v2 的画法，为我的角色设计一张三列两行六档表情底表。"

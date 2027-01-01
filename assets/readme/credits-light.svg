@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 111" width="960" height="111" role="img">
+<title>开源项目致谢</title>
+<defs><linearGradient id="wash"><stop stop-color="#f5f3fb"/><stop offset="1" stop-color="#e7eef7"/></linearGradient></defs>
+<g font-family="system-ui, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif">
+<rect width="960" height="111" rx="16" fill="url(#wash)"/>
+<path d="M690 0h270v111H630z" fill="#7b7fd6" opacity=".16"/>
+<path d="M752 0h208v111H692z" fill="#d8a24a" opacity=".13"/>
+<rect x="23" y="19" width="73" height="73" rx="17" fill="#fffbff"/>
+<g transform="translate(29 29)" fill="none" stroke="#3e4a6b" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M43 9a21 21 0 1 0 12 34A18 18 0 0 1 43 9z" fill="#3e4a6b" stroke="none" opacity=".85"/><path d="M53 13l2.2 6.3L61 21l-5.8 1.7L53 29l-2.2-6.3L45 21l5.8-1.7z" fill="#3e4a6b" stroke="none"/></g>
+<text x="117" y="51" font-size="32" font-weight="720" fill="#232845">开源项目致谢</text>
+<text x="119" y="79" font-size="16" fill="#566081">版式参考与同行</text>
+<text x="742" y="64" font-size="17" letter-spacing="2.4" text-anchor="middle" fill="#566081">CREDITS</text>
+<g transform="translate(858 54)" fill="#7b7fd6"><path d="M0-12l3.4 8.6L12 0l-8.6 3.4L0 12l-3.4-8.6L-12 0l8.6-3.4z"/></g>
+<g transform="translate(906 55)" fill="#d8a24a"><circle r="10" opacity=".28"/><path d="M4-10a10 10 0 1 0 5 16A8 8 0 0 1 4-10z"/></g>
+</g>
+</svg>
